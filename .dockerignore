@@ -1,0 +1,14 @@
+.git
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+.venv
+venv/
+dist/
+build/
+.gitignore
+Dockerfile
+buildspec.yml
